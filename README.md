@@ -1,5 +1,7 @@
 # Semáforo Inteligente con Cruce Peatonal (ESP32)
 
+[![Ver video del semáforo funcionando](https://img.youtube.com/vi/qlUlkAIfkg4/maxresdefault.jpg)](https://youtube.com/shorts/qlUlkAIfkg4)
+
 Sistema de control de tráfico vehicular y peatonal desarrollado en **ESP32** con **C++ (Arduino Framework)**. El proyecto implementa una máquina de estados no bloqueante con transiciones suaves de iluminación (PWM), señalización sonora y animaciones en una pantalla **OLED SSD1306**.
 
 ## Características principales
@@ -11,6 +13,9 @@ Sistema de control de tráfico vehicular y peatonal desarrollado en **ESP32** co
 * **Accesibilidad sonora:** Buzzer piezoeléctrico con tonos diferenciados para confirmar la pulsación del peatón (1000 Hz) y advertir el fin del cruce durante el parpadeo (2000 Hz).
 
 ## Componentes y conexión (Pinout)
+
+<img width="887" height="696" alt="image" src="https://github.com/user-attachments/assets/7b77d6d3-c23a-4755-83e9-988aeb97d322" />
+
 
 | Componente | Pin ESP32 | Descripción |
 | :--- | :---: | :--- |
